@@ -69,13 +69,13 @@ nav.navbar-default .navbar-brand:hover {
     background-color: olivedrab;
     width: 100%;
     margin: 0;
+    padding: 0;
+    list-style: none;
 }
 #nav-list li {
-    text-align: center;
     border-bottom: none;
 }
 #nav-list li:hover {
-  text-align: center;
   transition: color 0.2s ease-in-out;
   background-color: #606000;
 }
@@ -83,7 +83,6 @@ nav.navbar-default .navbar-brand:hover {
   text-decoration: none;
   color: #fff;
   font-size: 1.2em;
-  text-align: center;
   font-weight: bold;
   transition: color 0.2s ease-in-out;
   padding: 15px;
@@ -101,10 +100,9 @@ body > .container {
 }
 h1.heading {
   color: olive;
-  text-align: center;
   margin-bottom: 30px;
   font-size: 3.2em;
-  font-weight: 500;
+  font-weight: 600;
 }
 .card {
     margin-top: 4em;
@@ -126,7 +124,6 @@ h1.heading {
   font-size: 2em;
   margin-bottom: 10px;
   font-weight: bold;
-  text-align: center;
 }
 .card .card-text {
   font-size: 1em;
@@ -137,7 +134,6 @@ h1.heading {
   color: olive;
   font-weight: bold;
   margin-top: 10px;
-  text-align: center;
 }
 .card .card-text.reviews {
   background-color: #f8f8f8;
@@ -163,7 +159,6 @@ a.btn.btn-primary.back-to-top {
   margin-bottom: 5em;
   background-color: olivedrab;
   font-weight: 600;
-  text-align: center;
   margin-left: auto;
   margin-right:auto;
 }
@@ -173,7 +168,6 @@ a.btn.btn-primary.back-to-top:hover {
 footer {
   background-color: olive;
   color: #fff;
-  text-align: center;
   padding: 20px 0;
   width: 100%;
   bottom: 0;
